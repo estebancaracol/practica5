@@ -1,31 +1,43 @@
 # Práctica 5 — Bomberman (Qt / C++)
 
-Implementación del juego **Bomberman** con interfaz gráfica, desarrollada en **C++17 con Qt Widgets** y configurada con **CMake**.
+Recreación del clásico **Bomberman** con interfaz gráfica desarrollada en **C++17 y Qt** (Widgets + Multimedia) como quinta práctica de Informática II.
 
-## Requisitos
+Incluye sistema de juego completo: mapa con paredes y ladrillos destructibles, bombas con cuenta regresiva y explosión en cadena, enemigos con movimiento aleatorio, vidas, nivel, puntuación, puerta de salida por nivel, pantalla de inicio con animación, música y efectos de sonido, y ventana de récords.
 
-- CMake 3.16 o superior
-- Qt 5 o Qt 6 (módulo `Widgets`)
-- Compilador C++17
+## Contenido
+
+| Archivo / carpeta | Responsabilidad |
+|---|---|
+| `main.cpp`, `VentanaJuego.cpp/.h` | Punto de entrada y menú principal (iniciar, récords, salir) |
+| `Escena.cpp/.h` | Escena gráfica: mapa, temporizadores, nivel, puntuación, vidas y puerta |
+| `Jugador.cpp/.h`, `Enemigo.cpp/.h`, `Entidad.cpp/.h` | Personaje, enemigos y lógica base de colisiones/animación |
+| `Bomba.cpp/.h`, `Block.cpp/.h`, `Ladrillo.cpp/.h`, `Pared.cpp/.h` | Bombas, explosiones y bloques del mapa |
+| `PanelInfo.cpp/.h` | HUD con tiempo, puntuación, vidas y nivel |
+| `VentanaRecords.cpp/.h`, `VentanaPersonalizada.cpp/.h` | Ventana de récords y diálogos personalizados |
+| `Resources.qrc`, `images/`, `sounds/`, `fuente/` | Sprites, audio y tipografía incrustados como recursos Qt |
+| `Practica5_Bomberman.pro` | Proyecto qmake (Qt Widgets + Multimedia, C++17) |
+
+Todos los recursos se cargan mediante el sistema de recursos de Qt (`:/images/...`, `:/sounds/...`, `:/fuente/...`), por lo que **no depende de rutas absolutas** y es portable.
 
 ## Compilación y ejecución
 
+Requiere **Qt 5 o Qt 6** con los módulos `core`, `gui`, `widgets` y `multimedia`, y un compilador C++17.
+
+Desde Qt Creator: abrir `Practica5_Bomberman.pro` y compilar/ejecutar.
+
+Por terminal, desde la raíz del repositorio:
+
 ```bash
-cmake -S . -B build
-cmake --build build
-./build/Practica_5        # en Windows: .\build\Debug\Practica_5.exe
+qmake Practica5_Bomberman.pro
+make          # en Windows con MinGW: mingw32-make
+./Practica5_Bomberman
 ```
 
-También puede abrirse directamente como proyecto CMake en Qt Creator.
+## Controles
 
-## Estructura
+- **Flechas / WASD**: mover al personaje.
+- **Espacio**: colocar una bomba.
 
-| Archivo | Responsabilidad |
-|---|---|
-| `main.cpp`, `mainwindow.cpp/.h`, `mainwindow.ui` | Punto de entrada y ventana principal |
-| `personaje.cpp/.h` | Personaje controlado por el jugador |
-| `bomba.cpp/.h` | Bombas y su lógica de detonación |
-| `enemigos.cpp/.h` | Enemigos del tablero |
-| `imgs/` | Recursos gráficos (rutas relativas, sin depender de rutas absolutas del equipo original) |
+## Evolución
 
-> La carpeta `build/` y el archivo `CMakeLists.txt.user` (artefactos generados por el entorno) fueron retirados del repositorio y se ignoran mediante `.gitignore` para no volver a versionar compilaciones.
+Esta es la versión final y más completa del proyecto (recursos Qt, audio, pantallas y HUD). La implementación inicial de la práctica permanece en el historial de commits de Git, como registro del proceso de desarrollo.

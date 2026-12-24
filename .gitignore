@@ -1,19 +1,13 @@
-# Artefactos de CMake / compilación
+# Qt / qmake
 build/
-cmake-build-*/
-CMakeLists.txt.user
-CMakeLists.txt.user.*
+*.pro.user
 *.o
 *.obj
-*.a
-*.so
-*.dll
 *.exe
-*.out
-
-# Entornos / editores
-.vscode/
-.idea/
-*.autosave
-.DS_Store
-Thumbs.db
+*.pdb
+*.ilk
+Makefile*
+.qmake.stash
+moc_*
+qrc_*
+ui_*
