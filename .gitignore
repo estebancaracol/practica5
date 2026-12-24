@@ -1,0 +1,19 @@
+# Artefactos de CMake / compilación
+build/
+cmake-build-*/
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Entornos / editores
+.vscode/
+.idea/
+*.autosave
+.DS_Store
+Thumbs.db
