@@ -99,7 +99,7 @@ void MainWindow::cargarFondo() {
     scene->setSceneRect(0, 0, 820, 340);
 
     // Cargar la imagen de fondo
-    QPixmap bk("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/backgraund1.png");
+    QPixmap bk("imgs/backgraund1.png");
     if (bk.isNull()) {
         qDebug() << "Error: No se pudo cargar la imagen del fondo.";
         return;  // Salir si no se carga la imagen
@@ -132,7 +132,7 @@ void MainWindow::agregarBloquesDestructibles() {
     const int rows = 12;
     const int cols = 30;
 
-    QPixmap bloqueDestructible("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bloque2.png");
+    QPixmap bloqueDestructible("imgs/bloque2.png");
     if (bloqueDestructible.isNull()) {
         qDebug() << "Error: No se pudo cargar la imagen del bloque destructible.";
         return;
@@ -192,7 +192,7 @@ void MainWindow::agregarBloquesIndestructibles() {
     const int rows = 12;
     const int cols = 30;
 
-    QPixmap bloqueIndestructible("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bloque1.png");
+    QPixmap bloqueIndestructible("imgs/bloque1.png");
     if (bloqueIndestructible.isNull()) {
         qDebug() << "Error: No se pudo cargar la imagen del bloque.";
         return; // Salir si la imagen no se carga
@@ -219,7 +219,7 @@ void MainWindow::agregarParedes() {
     if (!scene) return;
 
     const int blockSize = 26;
-    QPixmap borde("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bloque1.png");
+    QPixmap borde("imgs/bloque1.png");
     if (borde.isNull()) {
         qDebug() << "Error: No se pudo cargar la imagen del borde.";
         return; // Salir si la imagen no se carga
@@ -252,7 +252,7 @@ void MainWindow::agregarPuerta() {
     if (!scene) return;
 
     const int blockSize = 26;
-    QPixmap puertaImg("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/puerta.png");
+    QPixmap puertaImg("imgs/puerta.png");
 
     if (puertaImg.isNull()) {
         qDebug() << "Error: No se pudo cargar la imagen de la puerta.";

@@ -45,29 +45,29 @@ Bomba::Bomba(QGraphicsItem *parent) :
 void Bomba::cargarSpritesBomba() {
     const QSize dimensionDeseada(22, 22);
 
-    spritesBomba.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bomba1").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesBomba.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bomba2").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesBomba.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bomba3").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesBomba.append(QPixmap("imgs/bomba1").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesBomba.append(QPixmap("imgs/bomba2").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesBomba.append(QPixmap("imgs/bomba3").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 }
 
 void Bomba::cargarSpritesExplosion() {
     const QSize dimensionDeseada(22, 22);
 
-    spritesExplosion.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/E1").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesExplosion.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/E2").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesExplosion.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/E3").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesExplosion.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/E4").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesExplosion.append(QPixmap("imgs/E1").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesExplosion.append(QPixmap("imgs/E2").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesExplosion.append(QPixmap("imgs/E3").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesExplosion.append(QPixmap("imgs/E4").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 }
 
 void Bomba::cargarSpritesBloqueDestruir() {
     const QSize dimensionDeseada(24, 24);  // Tamaño deseado para cada sprite
 
-    spritesBloqueDestruir.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bloque3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesBloqueDestruir.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bloque4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesBloqueDestruir.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bloque5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesBloqueDestruir.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bloque6.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesBloqueDestruir.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bloque7.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesBloqueDestruir.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/bloque8.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesBloqueDestruir.append(QPixmap("imgs/bloque3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesBloqueDestruir.append(QPixmap("imgs/bloque4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesBloqueDestruir.append(QPixmap("imgs/bloque5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesBloqueDestruir.append(QPixmap("imgs/bloque6.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesBloqueDestruir.append(QPixmap("imgs/bloque7.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesBloqueDestruir.append(QPixmap("imgs/bloque8.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 
     qDebug() << "Sprites cargados correctamente.";
 }

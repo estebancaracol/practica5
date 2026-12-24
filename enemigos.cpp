@@ -23,12 +23,12 @@ enemigo::enemigo(QGraphicsScene* scene, QVector<QPixmap>& sprites)
 void enemigo::cargarSpritesEnemigos(QVector<QPixmap>& spritesEnemigos) {
     const QSize dimensionDeseada(24, 24);  // Tamaño deseado para cada sprite
 
-    spritesEnemigos.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globo1.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesEnemigos.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globo2.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesEnemigos.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globo3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesEnemigos.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globo4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesEnemigos.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globo5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesEnemigos.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globo6.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEnemigos.append(QPixmap("imgs/globo1.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEnemigos.append(QPixmap("imgs/globo2.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEnemigos.append(QPixmap("imgs/globo3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEnemigos.append(QPixmap("imgs/globo4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEnemigos.append(QPixmap("imgs/globo5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEnemigos.append(QPixmap("imgs/globo6.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 
     qDebug() << "Sprites cargados correctamente.";
 }
@@ -36,11 +36,11 @@ void enemigo::cargarSpritesEnemigos(QVector<QPixmap>& spritesEnemigos) {
 void enemigo::cargarSpritesEnemigosColisionando(QVector<QPixmap>& spritesEliminar) {
     const QSize dimensionDeseada(24, 24);  // Tamaño deseado para cada sprite
 
-    spritesEliminar.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globocolision1.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesEliminar.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globocolision2.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesEliminar.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globocolision3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesEliminar.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globocolision4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesEliminar.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/globocolision5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEliminar.append(QPixmap("imgs/globocolision1.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEliminar.append(QPixmap("imgs/globocolision2.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEliminar.append(QPixmap("imgs/globocolision3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEliminar.append(QPixmap("imgs/globocolision4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesEliminar.append(QPixmap("imgs/globocolision5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 
     qDebug() << "Sprites cargados correctamente.";
 }

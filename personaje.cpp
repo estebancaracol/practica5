@@ -21,24 +21,24 @@ void Personaje::cargarSprites() {
     const QSize dimensionDeseada(24, 24);  // Tamaño deseado para cada sprite
 
     // Cargar y escalar sprites de movimiento a la derecha
-    spritesDerecha.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje7.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesDerecha.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje8.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesDerecha.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje9.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesDerecha.append(QPixmap("imgs/personaje7.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesDerecha.append(QPixmap("imgs/personaje8.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesDerecha.append(QPixmap("imgs/personaje9.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 
     // Cargar y escalar sprites de movimiento hacia abajo
-    spritesAbajo.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesAbajo.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesAbajo.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje6.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesAbajo.append(QPixmap("imgs/personaje4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesAbajo.append(QPixmap("imgs/personaje5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesAbajo.append(QPixmap("imgs/personaje6.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 
     // Cargar y escalar sprites de movimiento a la izquierda
-    spritesIzquierda.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje1.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesIzquierda.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje2.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesIzquierda.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesIzquierda.append(QPixmap("imgs/personaje1.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesIzquierda.append(QPixmap("imgs/personaje2.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesIzquierda.append(QPixmap("imgs/personaje3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 
     // Cargar y escalar sprites de movimiento hacia arriba
-    spritesArriba.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje10.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesArriba.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje11.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesArriba.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personaje12.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesArriba.append(QPixmap("imgs/personaje10.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesArriba.append(QPixmap("imgs/personaje11.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesArriba.append(QPixmap("imgs/personaje12.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 
     qDebug() << "Sprites cargados correctamente.";
 }
@@ -46,13 +46,13 @@ void Personaje::cargarSprites() {
 void Personaje::cargarSpritesPersonajeColisionando() {
     const QSize dimensionDeseada(24, 24);  // Tamaño deseado para cada sprite
 
-    spritesPersonajeColisionando.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personajecolision1.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesPersonajeColisionando.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personajecolision2.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesPersonajeColisionando.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personajecolision3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesPersonajeColisionando.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personajecolision4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesPersonajeColisionando.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personajecolision5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesPersonajeColisionando.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personajecolision6.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
-    spritesPersonajeColisionando.append(QPixmap("C:/Users/esteb/OneDrive/Escritorio/Informatica 2/Practica_5/imgs/personajecolision7.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesPersonajeColisionando.append(QPixmap("imgs/personajecolision1.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesPersonajeColisionando.append(QPixmap("imgs/personajecolision2.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesPersonajeColisionando.append(QPixmap("imgs/personajecolision3.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesPersonajeColisionando.append(QPixmap("imgs/personajecolision4.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesPersonajeColisionando.append(QPixmap("imgs/personajecolision5.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesPersonajeColisionando.append(QPixmap("imgs/personajecolision6.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
+    spritesPersonajeColisionando.append(QPixmap("imgs/personajecolision7.png").scaled(dimensionDeseada, Qt::KeepAspectRatio));
 
     qDebug() << "Sprites cargados correctamente.";
 }

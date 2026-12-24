@@ -26,7 +26,6 @@ También puede abrirse directamente como proyecto CMake en Qt Creator.
 | `personaje.cpp/.h` | Personaje controlado por el jugador |
 | `bomba.cpp/.h` | Bombas y su lógica de detonación |
 | `enemigos.cpp/.h` | Enemigos del tablero |
-| `mapa.cpp/.h` | Mapa, obstáculos y celdas |
-| `imgs/` | Recursos gráficos |
+| `imgs/` | Recursos gráficos (rutas relativas, sin depender de rutas absolutas del equipo original) |
 
 > La carpeta `build/` y el archivo `CMakeLists.txt.user` (artefactos generados por el entorno) fueron retirados del repositorio y se ignoran mediante `.gitignore` para no volver a versionar compilaciones.
