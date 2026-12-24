@@ -29,4 +29,4 @@ También puede abrirse directamente como proyecto CMake en Qt Creator.
 | `mapa.cpp/.h` | Mapa, obstáculos y celdas |
 | `imgs/` | Recursos gráficos |
 
-> La carpeta `build/` y el archivo `CMakeLists.txt.user` presentes en el repositorio son artefactos generados por el entorno; están ignorados a partir de este commit para evitar subir compilaciones futuras.
+> La carpeta `build/` y el archivo `CMakeLists.txt.user` (artefactos generados por el entorno) fueron retirados del repositorio y se ignoran mediante `.gitignore` para no volver a versionar compilaciones.
